@@ -20,6 +20,7 @@ What a later session would otherwise undo or re-ask. `(Owner)`: only the owner c
 
 ## Platform and distribution
 
+- The repo and folder are `feliscatus`, without the hyphen the workspace naming rule would add. (Owner)
 - NeoForge 1.21.1, though the owner's goose pack is Forge 1.20.1 and can't run it. (Owner)
 - The mod's own website is the only download; nothing on CurseForge or Modrinth. (Owner)
 - No shared framework until a second mod needs it. (Owner)

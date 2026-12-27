@@ -1,4 +1,4 @@
-# felis-catus
+# feliscatus
 
 A modular Minecraft mod (NeoForge 1.21.1) that adds real cat breeds as creatures to find and
 tame, with a website that builds a jar holding only what was picked. Training and talents
