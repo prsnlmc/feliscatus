@@ -6,7 +6,7 @@ status: started
 created: 2026-12-26
 updated: 2026-12-27
 owner: prsnlmc
-repo: prsnlmc/felis-catus
+repo: prsnlmc/feliscatus
 tags: [minecraft, mod, game, cats]
 stack: []
 effort:
@@ -93,7 +93,7 @@ References.
 
 ## Decided
 
-- Name: Felis Catus. Repo: `prsnlmc/felis-catus`, public.
+- Name: Felis Catus. Repo: `prsnlmc/feliscatus`, public.
 - Research comes first, and is extensive.
 - Personal project; the mod's own website is the only download.
 - Custom jar built in the browser: pick content, tune numbers, choose among tested
@@ -103,7 +103,7 @@ References.
 
 ## Open questions *
 
-- [x] Name? → Felis Catus (`felis-catus`).
+- [x] Name? → Felis Catus (`feliscatus`).
 - [x] What is in the first version? → Breeds only; training comes later.
 - [x] How do cats relate to Minecraft's own cat? → Each breed is its own creature in the world.
 - [x] What should talents feel like? → Cat-like, not a mirror of the dog talents.
